@@ -10,6 +10,7 @@ on:
     paths:
       - "apps/nopalcord-android/**"
       - "crates/vendor/eframe/Cargo.toml"
+      - "crates/vendor/epaint/src/**"
       - "Cargo.toml"
       - "Cargo.lock"
       - ".github/workflows/nopalcord-android.yml"
