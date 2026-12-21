@@ -321,7 +321,7 @@ impl FontImage {
 
     /// Returns the textures as `sRGBA` premultiplied pixels, row by row, top to bottom.
     #[inline]
-    pub fn srgba_pixels(&self) -> impl ExactSizeIterator<Item = Color32> + '_ {
+    pub fn srgba_pixels(&self, _gamma: Option<f32>) -> impl ExactSizeIterator<Item = Color32> + '_ {
         // We want to multiply with `vec4(alpha)` in the fragment shader:
         self.pixels.iter().map(|&a| Color32::from_rgba_premultiplied(a, a, a, a))
     }
